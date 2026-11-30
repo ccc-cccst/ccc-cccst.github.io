@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal homepage of Cao Lingwei, a student at South China University of Technology. Contact: 1927832237@qq.com.">
+  <meta name="theme-color" content="#f7f5ef">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Cao Lingwei · Personal Homepage">
+  <meta property="og:description" content="South China University of Technology · 1927832237@qq.com">
+  <title>Cao Lingwei · Personal Homepage</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f7f5ef;
+      --ink: #262b27;
+      --muted: #596159;
+      --line: #d8d9ce;
+      --accent: #365741;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Segoe UI", "Microsoft YaHei", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 7px;
+      border-radius: 2px;
+    }
+    .page {
+      width: min(1140px, calc(100% - 96px));
+      min-height: 100svh;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+    }
+    .masthead {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      padding: 34px 0 24px;
+      border-bottom: 1px solid var(--ink);
+      font-size: 13px;
+      letter-spacing: .02em;
+    }
+    .masthead-title { color: var(--muted); }
+    .contact-link {
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      padding: 4px 0;
+    }
+    .contact-link:hover { border-bottom-color: var(--ink); }
+    .profile {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(275px, .55fr);
+      gap: 70px;
+      align-items: center;
+      flex: 1;
+      padding: 100px 0 130px;
+    }
+    .introduction { padding-bottom: 10px; }
+    .eyebrow {
+      margin: 0 0 28px;
+      color: var(--accent);
+      font-size: 14px;
+      letter-spacing: .12em;
+    }
+    h1 {
+      margin: 0 0 32px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(64px, 8.4vw, 112px);
+      font-weight: 400;
+      line-height: 1.04;
+      letter-spacing: -.065em;
+    }
+    .biography {
+      margin: 0;
+      max-width: 530px;
+      font-size: 21px;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+    .institution { color: var(--ink); }
+    .contact {
+      align-self: center;
+      border-left: 1px solid var(--line);
+      padding: 15px 0 15px 38px;
+    }
+    h2 {
+      margin: 0 0 19px;
+      font-size: 12px;
+      letter-spacing: .14em;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .email {
+      display: inline-block;
+      max-width: 100%;
+      font-size: clamp(18px, 2vw, 24px);
+      line-height: 1.5;
+      letter-spacing: -.025em;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 7px;
+      overflow-wrap: anywhere;
+    }
+    .email:hover { color: var(--accent); }
+    .contact-note {
+      margin: 23px 0 0;
+      font-size: 13px;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+    .bottom-rule {
+      height: 1px;
+      margin-bottom: 32px;
+      background: var(--line);
+    }
+    @media (max-width: 850px) {
+      .page { width: calc(100% - 56px); }
+      .profile { grid-template-columns: 1fr; gap: 50px; padding: 80px 0; }
+      h1 { font-size: clamp(62px, 13vw, 100px); }
+      .contact { border-left: 0; border-top: 1px solid var(--line); padding: 30px 0 0; }
+      .contact-note { margin-top: 18px; }
+      .biography { font-size: 19px; }
+    }
+    @media (max-width: 420px) {
+      .page { width: calc(100% - 40px); }
+      .masthead { padding-top: 25px; font-size: 12px; }
+      .profile { padding: 65px 0; gap: 42px; }
+      h1 { font-size: 61px; letter-spacing: -.07em; }
+      .eyebrow { margin-bottom: 24px; }
+      .biography { font-size: 18px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+    @media print {
+      .page { min-height: auto; width: 100%; }
+      .profile { padding: 70px 0; }
+      .masthead .contact-link { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="masthead">
+      <span class="masthead-title">Personal homepage</span>
+      <a class="contact-link" href="#contact">Contact ↗</a>
+    </header>
+    <section class="profile" aria-label="Profile of Cao Lingwei">
+      <div class="introduction">
+        <p class="eyebrow" lang="zh-CN">华南理工大学</p>
+        <h1>Cao Lingwei</h1>
+        <p class="biography">I am a student at<br><span class="institution">South China University of Technology.</span></p>
+      </div>
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Email</h2>
+        <a class="email" href="mailto:1927832237@qq.com">1927832237@qq.com</a>
+        <p class="contact-note" lang="zh-CN">欢迎通过邮件与我联系。</p>
+      </section>
+    </section>
+    <div class="bottom-rule" aria-hidden="true"></div>
+  </main>
+</body>
+</html>
